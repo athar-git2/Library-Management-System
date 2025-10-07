@@ -46,11 +46,6 @@ The **Library Management System** is a simple command-line Java application that
    java -jar LibraryManagementSystem.jar
    ```
 
-## 📥 Download
-
-To download the latest release, visit:\
-[📌 Library Management System Releases](https://github.com/athar-git2/Library-Management-System/releases/latest/download/Library-Management-System-1.0.0.jar)
-
 ## 🤝 Contributing
 
 Feel free to **fork** the repository and submit **pull requests** with improvements. Contributions are welcome! 🎉
